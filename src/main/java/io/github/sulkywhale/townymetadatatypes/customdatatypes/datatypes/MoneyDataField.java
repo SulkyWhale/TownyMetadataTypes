@@ -1,9 +1,9 @@
-package io.github.sulkywhale.townymetadatatypes.datatypes;
+package io.github.sulkywhale.townymetadatatypes.customdatatypes.datatypes;
 
 import com.palmergames.bukkit.towny.TownyEconomyHandler;
 import com.palmergames.bukkit.towny.object.metadata.DecimalDataField;
-import io.github.sulkywhale.townymetadatatypes.DeserializableCustomDataField;
-import io.github.sulkywhale.townymetadatatypes.deserializers.MoneyDFDeserializer;
+import io.github.sulkywhale.townymetadatatypes.customdatatypes.DeserializableCustomDataField;
+import io.github.sulkywhale.townymetadatatypes.customdatatypes.deserializers.MoneyDFDeserializer;
 import org.jetbrains.annotations.NotNull;
 
 @DeserializableCustomDataField(MoneyDFDeserializer.class)

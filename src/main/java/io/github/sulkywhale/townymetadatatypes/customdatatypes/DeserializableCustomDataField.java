@@ -1,4 +1,4 @@
-package io.github.sulkywhale.townymetadatatypes;
+package io.github.sulkywhale.townymetadatatypes.customdatatypes;
 
 import com.palmergames.bukkit.towny.object.metadata.DataFieldDeserializer;
 

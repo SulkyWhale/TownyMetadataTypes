@@ -10,7 +10,7 @@ This library currently comes with the following custom metadata types:
 
 - `MoneyDataField` - An extension to the `DecimalDataField` within Towny, with values formatted for money.
 - `ResidentBooleanMapDataField` - A map with a resident key and a boolean value.
-- `ResidentDataField.java` - A resident.
+- `ResidentDataField` - A resident.
 - `ResidentIntegerMapDataField` - A map with a resident key and an integer value.
 - `ResidentDecimalMapDataField` - A map with a resident key and a decimal value.
 - `ResidentListDataField` - A list of residents.

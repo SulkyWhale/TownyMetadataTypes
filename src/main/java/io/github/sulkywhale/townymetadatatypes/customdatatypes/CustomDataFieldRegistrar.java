@@ -1,4 +1,4 @@
-package io.github.sulkywhale.townymetadatatypes;
+package io.github.sulkywhale.townymetadatatypes.customdatatypes;
 
 import com.palmergames.bukkit.towny.object.metadata.CustomDataField;
 import com.palmergames.bukkit.towny.object.metadata.DataFieldDeserializer;
@@ -7,7 +7,7 @@ import com.palmergames.bukkit.towny.object.metadata.MetadataLoader;
 import java.lang.reflect.Method;
 
 @SuppressWarnings("unused")
-public final class TownyMetadataTypes {
+public final class CustomDataFieldRegistrar {
 
     /**
      * Register a custom metadata field so Towny can deserialize it.

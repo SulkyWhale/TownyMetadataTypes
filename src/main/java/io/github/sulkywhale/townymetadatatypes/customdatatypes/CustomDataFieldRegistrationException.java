@@ -1,4 +1,4 @@
-package io.github.sulkywhale.townymetadatatypes;
+package io.github.sulkywhale.townymetadatatypes.customdatatypes;
 
 public class CustomDataFieldRegistrationException extends RuntimeException {
 

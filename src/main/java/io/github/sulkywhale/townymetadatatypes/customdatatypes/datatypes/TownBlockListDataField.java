@@ -1,11 +1,11 @@
-package io.github.sulkywhale.townymetadatatypes.datatypes;
+package io.github.sulkywhale.townymetadatatypes.customdatatypes.datatypes;
 
 import com.palmergames.bukkit.towny.TownyAPI;
 import com.palmergames.bukkit.towny.object.TownBlock;
 import com.palmergames.bukkit.towny.object.WorldCoord;
 import com.palmergames.bukkit.towny.object.metadata.CustomDataField;
-import io.github.sulkywhale.townymetadatatypes.DeserializableCustomDataField;
-import io.github.sulkywhale.townymetadatatypes.deserializers.TownBlockListDFDeserializer;
+import io.github.sulkywhale.townymetadatatypes.customdatatypes.DeserializableCustomDataField;
+import io.github.sulkywhale.townymetadatatypes.customdatatypes.deserializers.TownBlockListDFDeserializer;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
