@@ -21,8 +21,13 @@ If you would like a specific data type to be added, please create an [Ideas' dis
 
 ## Getting Started
 
-1. Add the project as a dependency to Maven in your pom.xml:
-    
+1. Add the project as a dependency for your project:
+
+   <details>
+   <summary>Maven</summary>
+   
+   Add the following to your pom.xml:
+       
     ```xml
     <repositories>
         <repository>
@@ -38,16 +43,17 @@ If you would like a specific data type to be added, please create an [Ideas' dis
         <version>3.0.0</version>
     </dependency>
     ```
+   
+   Shade and relocate the package to include it in your project and avoid namespace conflicts:
     
-    Shade and relocate the package to include it in your project and avoid namespace conflicts:
-    
-    Replace `{your package}` with the top-level package of your project.
+   Replace `{your package}` with the top-level package of your project.
     ```xml
    <plugin>
       <groupId>org.apache.maven.plugins</groupId>
       <artifactId>maven-shade-plugin</artifactId>
       <version>3.6.2</version>
       <configuration>
+         <dependencyReducedPomLocation>${project.build.directory}/dependency-reduced-pom.xml</dependencyReducedPomLocation>
           <minimizeJar>true</minimizeJar> <!-- This line is optional. It will remove unused classes, which may break other libraries -->
           <relocations>
               <relocation>
@@ -66,14 +72,56 @@ If you would like a specific data type to be added, please create an [Ideas' dis
       </executions>
    </plugin>
     ```
+   
+   </details>
+   
+   <details>
+   <summary>Gradle</summary>
+   
+   Add the following to your build.gradle.kts:
+   
+   ```kotlin
+   repositories {
+       maven { url = uri("https://jitpack.io") }
+      // ...
+   }
+   ```
+   ```kotlin
+   dependencies {
+       implementation("com.github.sulkywhale:townymetadatatypes:3.0.0")
+      // ...
+   }
+   ```
+   
+   Add the shadowJar plugin to include this project in your own project:
+   
+   ```kotlin
+   plugins {
+       // ...
+      id("com.gradleup.shadow") version "9.6.1"
+   }
+   ```
+   
+   Relocate the package to avoid namespace conflicts:
+   
+   Replace `{your package}` with the top-level package of your project.
+   
+   ```kotlin
+   tasks.shadowJar {
+       relocate("io.github.sulkywhale.townymetadatatypes", "{your package}.townymetadatatypes")
+       minimize() // This line is optional. It will remove unused classes, which may break other libraries
+   }
+   ```
+   
+   </details>
 
 2. Register the data types you wish to use in the `onEnable()` method for your plugin:
     
     ```java
      @Override
      public void onEnable() {
-         TownyMetadataTypes.registerDataField(StringListDataField.class);
-         TownyMetadataTypes.registerDataField(ResidentIntegerMapDataField.class);
+         CustomDataFieldRegistrar.registerDataField(StringListDataField.class);
+         CustomDataFieldRegistrar.registerDataField(ResidentIntegerMapDataField.class);
      }
     ```
 
