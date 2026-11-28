@@ -35,7 +35,7 @@ If you would like a specific data type to be added, please create an [Ideas' dis
     <dependency>
         <groupId>com.github.sulkywhale</groupId>
         <artifactId>townymetadatatypes</artifactId>
-        <version>2.0.0</version>
+        <version>3.0.0</version>
     </dependency>
     ```
     
