@@ -126,6 +126,7 @@ public final class DataFieldMigrator implements Listener {
         } catch (DataFieldMigrationException e) {
             plugin.getLogger().warning(e.getMessage());
         }
+        registerListener();
     }
 
     /**
@@ -143,6 +144,7 @@ public final class DataFieldMigrator implements Listener {
         } catch (DataFieldMigrationException e) {
             plugin.getLogger().warning(e.getMessage());
         }
+        registerListener();
     }
 
     /**
@@ -166,6 +168,7 @@ public final class DataFieldMigrator implements Listener {
         } catch (DataFieldMigrationException e) {
             plugin.getLogger().warning(e.getMessage());
         }
+        registerListener();
     }
 
     @EventHandler
@@ -195,5 +198,9 @@ public final class DataFieldMigrator implements Listener {
             }
             plugin.getLogger().info(String.format("Completed migrating metadata in %s ms.", System.currentTimeMillis() - start));
         });
+    }
+
+    private void registerListener() {
+        plugin.getServer().getPluginManager().registerEvents(this, plugin);
     }
 }
