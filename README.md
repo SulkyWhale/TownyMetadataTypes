@@ -151,6 +151,8 @@ public void useStringList(Town town) {
 }
 ```
 
+See [this page](https://github.com/SulkyWhale/TownyMetadataTypes/wiki/Using-Migrations) on how to use the different data field migrations.
+
 Please note that these data types will not be available until after the server has loaded, because Towny deserializes all metadata on the first tick of the server. If your plugin relies on metadata, using these data types, to load, listen to the [LoadedMetadataEvent](https://townyadvanced.github.io/Towny/javadoc/release/com/palmergames/bukkit/towny/event/LoadedMetadataEvent.html) event and run your logic in the listener.
 
 If you are not familiar with how Towny metadata works, visit the [Towny wiki](https://github.com/TownyAdvanced/Towny/wiki/Configuring-Metadata-in-Towny-objects.) to learn more.
